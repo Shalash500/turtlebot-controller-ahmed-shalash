@@ -25,7 +25,7 @@ def get_key(settings):
 class TurtlebotController(Node):
     def __init__(self):
         super().__init__("turtlebot_controller")
-        # Create a publisher that publishes on /cmd_vel toic
+        # Create a publisher that publishes on /cmd_vel topic
         self.publisher_ = self.create_publisher(Twist, "/cmd_vel", 10)
         self.get_logger().info("TurtleBot Controller Started. Use W/A/S/D to move, Q to quit.")
 
